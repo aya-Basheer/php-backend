@@ -1,9 +1,11 @@
 <?php
 declare(strict_types=1);
-//using GET here for allow user tp share link  
+session_start();
 
-$name = $_GET['name']?? 'Guest'?>
+$name = $_GET['name'] ?? 'Guest';
 
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +14,6 @@ $name = $_GET['name']?? 'Guest'?>
     <title>Greeting</title>
 </head>
 <body>
-  <h1>Hello , <?php
-  htmlspecialchars($name)?></h1>  
+  <h1>Hello, <?php echo htmlspecialchars($name); ?></h1>  
 </body>
 </html>
